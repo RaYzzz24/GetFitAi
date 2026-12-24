@@ -6,6 +6,16 @@ A fitness web app that builds a workout and meal plan from your age, height, wei
 
 Take it, change it, submit it, build on it. It is MIT licensed.
 
+## Add your own API keys and backend services
+
+My keys and database are not in this repo. You need your own:
+
+- **Firebase project** for Google sign-in
+- **MongoDB database** for user data
+- **`JWT_SECRET`**, a long random string that signs logins
+
+The backend code is in the `backend` folder, and you run it yourself with your own values. The steps are in [Run it](#run-it).
+
 ## What it does
 
 - **Google sign-in** and a short onboarding form
